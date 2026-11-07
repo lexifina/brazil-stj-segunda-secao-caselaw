@@ -3,8 +3,8 @@
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the Superior Tribunal de Justiça (the Segunda Seção), Brazil, which global-law reads at `brazil/stj-segunda-secao/caselaw/`.
 
 Every acórdão of the STJ's private law: the 3rd and 4th Turmas and the 2nd Section that the STJ's open-data portal publishes with its full text, as a git history: one file per
-acórdão, one commit per acórdão, dated the day it was decided where its text says so (125,610), else the day it was
-published in the Diário da Justiça (43,985). 169,595 acórdãos from 2021-02-01 to 2025-02-28, as the portal held them on 2026-11-07.
+acórdão, one commit per acórdão, dated the day it was decided where its text says so (197,048), else the day it was
+published in the Diário da Justiça (44,673). 241,721 acórdãos from 2021-02-01 to 2026-01-13, as the portal held them on 2026-11-07.
 
 ## Questions as git commands
 
@@ -31,7 +31,7 @@ laws: every commit is `Kind: court`.
 Links come from citations in the text ("art. 1.022 do CPC", "art. 5º, LV, da CF", "arts. 186 e 927 do Código Civil",
 "art. 33 da Lei n. 11.343/2006", "(CPC, art. 1.022)"), kept only where they land on an article file brazil-law holds. A
 bare "CPC" is the 2015 Code from 18 March 2016 and the 1973 Code before; a bare "CC" is the 2002 Code from 11 January
-2003. 770,653 are linked.
+2003. 1,159,205 are linked.
 
 ## Source and licence
 The acórdãos come from the STJ's open-data portal, dataset "Íntegras de Decisões Terminativas e Acórdãos do Diário da
